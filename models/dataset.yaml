@@ -1,0 +1,20 @@
+path: . # Dataset root dir (current folder)
+
+train: images/train # Relative path to training images
+val: images/val # Relative path to validation images
+test: images/test # Relative path to test images (optional)
+
+# Number of classes
+nc: 9
+
+# Class names (matching your ACTION_CLASSES mapping)
+names:
+  0: squat
+  1: run
+  2: sit
+  3: stretch
+  4: walk
+  5: jump
+  6: bendover
+  7: stand
+  8: lying
